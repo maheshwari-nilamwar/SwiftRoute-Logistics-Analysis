@@ -36,6 +36,7 @@ Analyzes hub performance, order volume, capacity, and processing time.
 ![Hubs Overview](Dashboard/Hubs%20Overview.png)
 
 ### 3. Drivers Overview
+Provides insights into driver ratings, experience, delivery performance, and delays.
 ![Drivers Overview](Dashboard/Drivers%20Overview.png)
 
 ### 4. Vehicles Overview
