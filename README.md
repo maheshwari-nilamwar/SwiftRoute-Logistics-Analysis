@@ -29,15 +29,18 @@ The project uses four datasets:
 
 ### 1. Main Overview
 Provides an overview of key logistics KPIs, including total orders, on-time delivery rate, customer satisfaction, and average delivery time.
+![Main Overview](Dashboard/Overview.png)
 
 ### 2. Hubs Overview
 Analyzes hub performance, order volume, capacity, and processing time.
+![Hubs Overview](Dashboard/Hubs%20Overview.png)
 
 ### 3. Drivers Overview
-Provides insights into driver ratings, experience, delivery performance, and delays.
+![Drivers Overview](Dashboard/Drivers%20Overview.png)
 
 ### 4. Vehicles Overview
 Analyzes vehicle status, utilization, breakdowns, and vehicle model performance.
+![Vehicles Overview](Dashboard/Vehicles%20Overview.png)
 
 ## Key Performance Indicators (KPIs)
 - Total Orders
